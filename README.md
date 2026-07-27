@@ -1,111 +1,38 @@
-<h1 align="center">Hi 👋, I'm Navaneeth B</h1>
-<h3 align="center">Full Stack MERN Developer | AI Enthusiast | Cloud & Cybersecurity Explorer</h3>
+<h1 align="center">Hi there 👋, I'm Navaneeth B</h1> <h3 align="center">Full Stack Developer (MERN) | AI • Cybersecurity • Cloud Enthusiast</h3> <p align="center"> <a href="https://linkedin.com/in/navaneeth-b-74a4143ab" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /> </a> <a href="mailto:navaneeth3239@gmail.com"> <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /> </a> <a href="https://github.com/Navaneeth3239" target="_blank"> <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /> </a> </p>
+🚀 About Me
 
-<p align="center">
-  <a href="https://github.com/Navaneeth3239">
-    <img src="https://komarev.com/ghpvc/?username=Navaneeth3239&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  </a>
-</p>
+I'm a Full Stack Developer who loves building practical, scalable web applications that solve real-world problems using modern software engineering practices. I'm deeply passionate about Full Stack Development, Artificial Intelligence, Cybersecurity, and Cloud Computing, and I enjoy turning ideas into clean, functional products.
 
----
+🔭 Currently building end-to-end MERN stack applications
+🌱 Constantly exploring AI, Cybersecurity, and Cloud technologies
+💡 Interested in freelance opportunities and collaborative projects
+⚡ Fun fact: I love solving real-world problems with code
+🛠️ Tech Stack
 
-## 🚀 About Me
+Languages
 
-- 💻 Passionate about building scalable and practical web applications.
-- 🌱 Exploring **Artificial Intelligence, Cloud Computing, and Cybersecurity**.
-- ⚡ Love creating clean, responsive, and user-friendly web experiences.
-- 🛠️ Always learning modern technologies and best development practices.
-- 🤝 Open to collaborating on interesting open-source and MERN projects.
+<p> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> </p>
 
----
+Frontend
 
-## 🛠️ Tech Stack
+<p> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" /> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /> </p>
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+Backend
 
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+<p> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" /> </p>
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+Database
 
-### Database
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+<p> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" /> </p>
 
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+Tools & Platforms
 
----
-
-## 🚀 Featured Projects
-
-### 🩸 Life Flow – Blood Bank Management System
-- Connects blood donors with patients efficiently.
-- Features donor registration, OTP authentication, blood search, urgent requests, and an admin dashboard.
-
-### 💪 Flourish-Fit – Fitness & Wellness Platform
-- MERN Stack application for tracking workouts and monitoring progress.
-- Responsive, modern UI with a focus on user experience.
-
-### 📊 College Feedback System
-- Feedback management platform built with React, Node.js, Express, and Supabase.
-- Generates structured PDF reports and supports a large number of users.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Navaneeth3239&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Navaneeth3239&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Navaneeth3239&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-## 🌐 Connect with Me
-
-<p align="left">
-<a href="https://github.com/Navaneeth3239" target="blank">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://linkedin.com/in/navaneeth-b-74a4143ab" target="blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:navaneeth3239@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-</p>
-
----
-
-## 💡 Interests
-
-- 🤖 Artificial Intelligence
-- 🌐 Full Stack Web Development
-- ☁️ Cloud Computing
-- 🔐 Cybersecurity
-- 🐧 Linux
-- 🚀 Open Source
-
----
-
-<p align="center">
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
-</p>
+<p> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /> <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" /> <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" /> <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" /> </p>
+🌟 Featured Projects
+<table> <tr> <td width="50%"> <h4>🩸 Life Flow — Blood Bank Management System</h4> <p><em>HTML • Tailwind CSS • JavaScript • Node.js</em></p> <ul> <li>Responsive platform connecting blood donors with patients</li> <li>Donor registration, OTP authentication & blood search</li> <li>Urgent request handling with an admin dashboard</li> </ul> </td> <td width="50%"> <h4>💪 Flourish-Fit — Fitness & Wellness Platform</h4> <p><em>React • Node.js • Express • MongoDB</em></p> <ul> <li>Full MERN stack platform for workout tracking</li> <li>Progress monitoring toward health goals</li> <li>Modern, responsive and user-friendly interface</li> </ul> </td> </tr> <tr> <td width="50%"> <h4>📋 College Feedback System</h4> <p><em>React • Node.js • Express • Supabase</em></p> <ul> <li>Collects structured feedback and auto-generates PDF reports</li> <li>Built to scale efficiently for large numbers of users</li> </ul> </td> <td width="50%"> <h4>🚀 More Coming Soon</h4> <p><em>Always building, always learning</em></p> <ul> <li>Check out my pinned repositories for the latest work</li> <li>Open to collaboration on interesting projects</li> </ul> </td> </tr> </table>
+🏆 Certifications
+🎖️ Certificate of Creativity — NP Skills Foundation
+📊 GitHub Stats
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=Navaneeth3239&show_icons=true&theme=radical&count_private=true" alt="Navaneeth's GitHub Stats" height="165"/> <img src="https://github-readme-streak-stats.herokuapp.com/?user=Navaneeth3239&theme=radical" alt="Navaneeth's GitHub Streak" height="165"/> </p> <p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Navaneeth3239&layout=compact&theme=radical" alt="Top Languages" /> </p>
+📫 Let's Connect
+<p align="center"> I'm always open to discussing new projects, freelance opportunities, or collaborations.<br/> Feel free to reach out — let's build something great together! </p> <p align="center"> <a href="mailto:navaneeth3239@gmail.com">📧 navaneeth3239@gmail.com</a> &nbsp;|&nbsp; <a href="https://linkedin.com/in/navaneeth-b-74a4143ab">🔗 LinkedIn</a> &nbsp;|&nbsp; <a href="https://github.com/Navaneeth3239">💻 GitHub</a> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=Navaneeth3239&color=blueviolet&style=flat-square" alt="Profile Views" /> </p>
