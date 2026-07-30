@@ -106,9 +106,25 @@ I'm actively growing my expertise in **AI, Cybersecurity, and Cloud Computing**,
 
 <br/>
 
-## 🏆 Certifications
+## 🏆 Certifications & Achievements
 
-- 🎖️ **Certificate of Creativity** — NP Skills Foundation
+### Industry Certifications
+- **☁️ Oracle Certified Foundations Associate** — Oracle Cloud Infrastructure 2025 (September 2025 – September 2027)
+  - Demonstrates hands-on knowledge of Oracle Cloud services, infrastructure, and deployment practices
+
+### Hackathons & Competitions
+- **🥇 Rathinum Grand Fest (RGF) Hackathon** — First Prize Winner (March 2026)
+  - India's Mega Techno-Cultural Fest, Rathinum Group of Institutions, Coimbatore
+  - Competed against 100+ developers; recognized for exceptional talent, skills, and dedication
+
+- **📡 POLY FIESTA State-Level Technical Symposium** — Participant (KS Rangsamy Institute of Technology)
+  - Showcased technical knowledge at state-level competition
+  - Score: 32 / 40
+
+### Additional Achievements
+- **🎖️ Certificate of Creativity** — NP Skills Foundation (June 2026)
+- **34 GitHub Contributions** (Feb 2026 – Present)
+- **3-day Current Streak** on GitHub (actively shipping code)
 
 <br/>
 
@@ -118,15 +134,39 @@ I'm actively growing my expertise in **AI, Cybersecurity, and Cloud Computing**,
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Navaneeth3239&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
+<br/>
+
+## 📚 Learning & Growth
+
+**Current Focus:**
+- **Cloud Infrastructure** — Oracle Certified; actively building scalable cloud applications
+- **AI/Machine Learning** — Python, model optimization, LLM integrations
+- **Cybersecurity** best practices — authentication, data protection, secure API design
+- **DevOps fundamentals** — container orchestration, CI/CD pipelines
+
+**Competitive Edge:**
+- Won hackathon competition (March 2026) against 100+ developers
+- Industry-recognized cloud certification at early career stage
+- Proven ability to perform under pressure and deliver quality code quickly
+
+Why This Matters: I don't just use frameworks — I understand the principles behind them. I've proven this in competitive settings. This helps me make better architectural decisions, debug faster, and contribute meaningfully from day one.
+
+<br/>
+
+## 🎯 What I'm Looking For
+
+✅ **Full-stack roles** where I can own features end-to-end  
+✅ **Teams that value code quality** and thoughtful architecture  
+✅ **Mentorship opportunities** from senior developers  
+✅ **Real problems** that need solving, not placeholder projects  
+✅ **Internships & Entry-level opportunities** where I can contribute meaningfully and grow  
 
 <br/>
 
 ## 📫 Let's Connect
 
-<p align="center">
-I'm actively looking for full-time and internship opportunities as a Full Stack Developer.<br/>
+I'm actively looking for full-time and internship opportunities as a Full Stack Developer.  
 If you're hiring or just want to talk tech, I'd love to hear from you.
-</p>
 
 <p align="center">
   <a href="mailto:navaneeth3239@gmail.com"><img src="https://img.shields.io/badge/📧_Email_Me-6C3EF4?style=for-the-badge&logoColor=white"/></a>
