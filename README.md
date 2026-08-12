@@ -46,7 +46,7 @@ I'm actively growing my expertise in **AI, Cybersecurity, and Cloud Computing**,
 
 **Frontend**
 <br/>
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,react" />
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs" />
 
 </td>
 <td valign="top" width="50%">
@@ -58,6 +58,7 @@ I'm actively growing my expertise in **AI, Cybersecurity, and Cloud Computing**,
 **Tools & Workflow**
 <br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
 
 </td>
 </tr>
