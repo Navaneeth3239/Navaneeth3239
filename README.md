@@ -168,9 +168,18 @@ Why This Matters: I don't just use frameworks — I understand the principles be
 I'm actively looking for full-time and internship opportunities as a Full Stack Developer.  
 If you're hiring or just want to talk tech, I'd love to hear from you.
 
-<p align="center">
-  <a href="mailto:navaneeth3239@gmail.com"><img src="https://img.shields.io/badge/📧_Email_Me-6C3EF4?style=for-the-badge&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/navaneeth-b-74a4143ab"><img src="https://img.shields.io/badge/🔗_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logoColor=white"/></a>
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6C3EF4,100:2C3E92&height=120&section=footer"/>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:auto" data-h="160" viewBox="0 0 1200 160" role="img" aria-label="Thanks for visiting">
+  <defs>
+    <linearGradient id="f-bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5B2FD6"/>
+      <stop offset="1" stop-color="#0B1026"/>
+    </linearGradient>
+    <clipPath id="f-card"><rect width="1200" height="160" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#f-card)">
+    <rect width="1200" height="160" fill="url(#f-bg)"/>
+    <path d="M0 45C220 5 420 80 660 45S1020 15 1200 45V0H0Z" fill="#FFFFFF" fill-opacity="0.08"/>
+    <path d="M0 130C260 90 480 165 760 125S1060 115 1200 135V160H0Z" fill="#FFFFFF" fill-opacity="0.08"/>
+    <text x="600" y="94" text-anchor="middle" font-family="'Segoe UI',Poppins,Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#FFFFFF">Thanks for visiting. Let's build something real.</text>
+  </g>
+</svg>
