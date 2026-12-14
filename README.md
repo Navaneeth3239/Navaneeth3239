@@ -1,185 +1,387 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C3E92,100:6C3EF4&height=200&section=header&text=Navaneeth%20B&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MERN%20Stack&descAlignY=58&descSize=18"/>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navaneeth B | Full Stack Developer (MERN)</title>
+<style>
+  :root {
+    --bg-dark: #0f2027;
+    --bg-mid: #203a43;
+    --bg-light: #2c5364;
+    --accent: #36bcf7;
+    --accent-2: #2ecc71;
+    --text: #e8f1f5;
+    --muted: #a9c3cf;
+    --card: rgba(255, 255, 255, 0.06);
+    --border: rgba(54, 188, 247, 0.25);
+  }
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=2800&pause=1000&color=6C3EF4&center=true&vCenter=true&width=650&lines=Building+scalable+web+apps+that+solve+real+problems;MERN+Stack+%7C+AI+%7C+Cybersecurity+%7C+Cloud;Turning+ideas+into+clean%2C+production-ready+code" alt="Typing SVG" />
-</p>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
 
-<p align="center">
-  <a href="mailto:navaneeth3239@gmail.com"><img src="https://img.shields.io/badge/Email-6C3EF4?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/navaneeth-b-74a4143ab" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/Navaneeth3239" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Open_to_Work-2ECC71?style=for-the-badge&logo=checkmarx&logoColor=white"/>
-</p>
+  html { scroll-behavior: smooth; }
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Navaneeth3239&color=6C3EF4&style=flat-square&label=PROFILE+VIEWS"/>
-</p>
+  body {
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    line-height: 1.6;
+    /* Body background. To use a photo instead, replace the gradient with:
+       background: linear-gradient(rgba(15,32,39,0.85), rgba(44,83,100,0.85)), url("your-image.jpg") center/cover fixed; */
+    background: linear-gradient(135deg, var(--bg-dark) 0%, var(--bg-mid) 50%, var(--bg-light) 100%) fixed;
+    min-height: 100vh;
+  }
 
-<br/>
+  .container { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
 
-## 👋 About Me
+  /* Header */
+  header {
+    text-align: center;
+    padding: 90px 20px 60px;
+    animation: fadeUp 0.9s ease both;
+  }
+  header h1 {
+    font-size: clamp(2.4rem, 6vw, 3.6rem);
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+  header .role {
+    margin-top: 10px;
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    color: var(--accent);
+    font-weight: 500;
+  }
+  header .tagline {
+    margin-top: 18px;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .badges {
+    margin-top: 28px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+  }
+  .badge {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: transform 0.2s ease, background 0.2s ease;
+  }
+  .badge:hover { transform: translateY(-3px); background: rgba(54, 188, 247, 0.18); }
+  .badge.open { border-color: var(--accent-2); color: var(--accent-2); }
 
-I'm a **Full Stack Developer** specializing in the **MERN stack**, focused on building responsive, scalable web applications that solve real, tangible problems — not just tech demos. I write clean, maintainable code and care about the details that separate a working prototype from a production-ready product.
+  /* Sections */
+  section {
+    padding: 56px 0;
+    animation: fadeUp 0.8s ease both;
+  }
+  section + section { border-top: 1px solid rgba(255,255,255,0.08); }
 
-I'm actively growing my expertise in **AI, Cybersecurity, and Cloud Computing**, and I bring a builder's mindset to every project: understand the problem, design a practical solution, ship it, and iterate.
+  h2 {
+    font-size: 1.7rem;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  h2::after {
+    content: "";
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+    border-radius: 2px;
+  }
 
-**What I bring to a team:**
+  p.lead { color: var(--muted); margin-bottom: 14px; }
+  p.lead strong, li strong { color: var(--text); }
 
-| | |
-|---|---|
-| 🧩 **Problem-first thinking** | I design around real user needs — donor matching, feedback pipelines, fitness tracking — not just features for their own sake |
-| ⚙️ **End-to-end ownership** | Comfortable across the stack — from responsive UI to REST APIs to database design |
-| 📈 **Built to scale** | I structure projects to comfortably handle real user load, not just a demo dataset |
-| 🚀 **Fast, self-directed learner** | I pick up new tools and technologies quickly and apply them to solve problems immediately |
+  /* Cards */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px;
+    backdrop-filter: blur(6px);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+  }
+  .card h3 { font-size: 1.15rem; margin-bottom: 4px; }
+  .card .sub { color: var(--accent); font-size: 0.9rem; margin-bottom: 4px; }
+  .card .stack { color: var(--muted); font-size: 0.85rem; margin-bottom: 12px; }
+  .card ul { padding-left: 18px; color: var(--muted); font-size: 0.95rem; }
+  .card li { margin-bottom: 6px; }
 
-<br/>
+  /* Strength table */
+  .strengths { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  .strength {
+    background: var(--card);
+    border-left: 3px solid var(--accent);
+    border-radius: 10px;
+    padding: 16px 18px;
+  }
+  .strength h4 { margin-bottom: 4px; font-size: 1rem; }
+  .strength p { color: var(--muted); font-size: 0.92rem; }
 
-## 🛠️ Technical Skills
+  /* Skills */
+  .skill-group { margin-bottom: 22px; }
+  .skill-group h4 { color: var(--accent); margin-bottom: 10px; font-size: 1rem; }
+  .pills { display: flex; flex-wrap: wrap; gap: 10px; }
+  .pill {
+    padding: 7px 14px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+    font-size: 0.9rem;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+  .pill:hover { background: rgba(54,188,247,0.2); transform: scale(1.05); }
 
-<table>
-<tr>
-<td valign="top" width="50%">
+  /* Achievements */
+  .achv {
+    display: flex;
+    gap: 16px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 16px;
+    transition: transform 0.25s ease;
+  }
+  .achv:hover { transform: translateX(6px); }
+  .achv .icon { font-size: 1.8rem; }
+  .achv h3 { font-size: 1.05rem; }
+  .achv .meta { color: var(--muted); font-size: 0.88rem; }
 
-**Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=python,js" />
+  /* Growing / looking for */
+  .list-check { list-style: none; }
+  .list-check li { margin-bottom: 10px; color: var(--muted); }
+  .list-check li::before { content: "✔ "; color: var(--accent-2); font-weight: bold; }
 
-**Frontend**
-<br/>
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs" />
+  /* Contact */
+  .contact { text-align: center; }
+  .contact .buttons { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+  .btn {
+    display: inline-block;
+    padding: 12px 26px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, var(--accent), #2c8fd6);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .btn:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(54,188,247,0.35); }
+  .btn.alt { background: transparent; border: 1px solid var(--accent); }
 
-</td>
-<td valign="top" width="50%">
+  footer {
+    text-align: center;
+    padding: 30px 20px 50px;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
 
-**Backend & Database**
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,supabase" />
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
 
-**Tools & Workflow**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman" />
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
 
-</td>
-</tr>
-</table>
+<header class="container">
+  <h1>Navaneeth B</h1>
+  <p class="role">Full Stack Developer | MERN Stack</p>
+  <p class="tagline">Building responsive, scalable web applications that solve real problems</p>
+  <div class="badges">
+    <a class="badge" href="mailto:navaneeth3239@gmail.com">📧 Email</a>
+    <a class="badge" href="https://linkedin.com/in/navaneeth-b-74a4143ab" target="_blank" rel="noopener">💼 LinkedIn</a>
+    <a class="badge" href="https://github.com/Navaneeth3239" target="_blank" rel="noopener">💻 GitHub</a>
+    <span class="badge open">🟢 Open to Work</span>
+  </div>
+</header>
 
-<br/>
+<main class="container">
 
-## 💼 Featured Projects
+  <section id="about">
+    <h2>👋 About Me</h2>
+    <p class="lead">I'm a <strong>Full Stack Developer</strong> focused on the <strong>MERN stack</strong>. I build responsive, scalable web applications that solve practical problems, and I care about clean code, clear structure, and a good user experience.</p>
+    <p class="lead">I'm also growing my skills in <strong>Artificial Intelligence, Cybersecurity, and Cloud Computing</strong>, and I follow a simple approach on every project: understand the problem, design a practical solution, build it, and improve it.</p>
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<h4>🩸 Life Flow</h4>
-<p><b>Blood Bank Management System</b></p>
-<p><sub>HTML • Tailwind CSS • JavaScript • Node.js</sub></p>
-<ul>
-<li>Built a full donor–patient matching platform with OTP-verified registration</li>
-<li>Designed urgent-request handling so critical needs surface first</li>
-<li>Includes an admin dashboard for real-time oversight</li>
-</ul>
-</td>
-<td width="33%" valign="top">
-<h4>💪 Flourish-Fit</h4>
-<p><b>Fitness & Wellness Platform</b></p>
-<p><sub>React • Node.js • Express • MongoDB</sub></p>
-<ul>
-<li>Full MERN application for workout logging and goal tracking</li>
-<li>Built a clean, responsive UI focused on daily user engagement</li>
-<li>Structured backend to support growing user data over time</li>
-</ul>
-</td>
-<td width="33%" valign="top">
-<h4>📋 Feedback System</h4>
-<p><b>College Feedback Platform</b></p>
-<p><sub>React • Node.js • Express • Supabase</sub></p>
-<ul>
-<li>Automated structured PDF report generation from raw survey data</li>
-<li>Engineered to handle high submission volume efficiently</li>
-<li>Reduced manual effort in collecting and processing feedback</li>
-</ul>
-</td>
-</tr>
-</table>
+    <div class="strengths" style="margin-top: 26px;">
+      <div class="strength">
+        <h4>🧩 Problem-first thinking</h4>
+        <p>I start from real user needs, such as donor matching, feedback collection, and fitness tracking.</p>
+      </div>
+      <div class="strength">
+        <h4>⚙️ End-to-end development</h4>
+        <p>Comfortable across the stack: responsive UI, REST APIs, and database design.</p>
+      </div>
+      <div class="strength">
+        <h4>📈 Scalability mindset</h4>
+        <p>I structure projects so they can handle growing data and users.</p>
+      </div>
+      <div class="strength">
+        <h4>🚀 Fast learner</h4>
+        <p>I pick up new tools quickly and apply them to real problems.</p>
+      </div>
+    </div>
+  </section>
 
-<p align="center"><i>📌 More projects and case studies on my <a href="https://github.com/Navaneeth3239?tab=repositories">GitHub repositories</a></i></p>
+  <section id="skills">
+    <h2>🛠️ Technical Skills</h2>
+    <div class="skill-group">
+      <h4>Languages</h4>
+      <div class="pills"><span class="pill">Python</span><span class="pill">JavaScript</span></div>
+    </div>
+    <div class="skill-group">
+      <h4>Frontend</h4>
+      <div class="pills"><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">Tailwind CSS</span><span class="pill">React</span></div>
+    </div>
+    <div class="skill-group">
+      <h4>Backend & Database</h4>
+      <div class="pills"><span class="pill">Node.js</span><span class="pill">Express.js</span><span class="pill">MongoDB</span><span class="pill">Supabase</span></div>
+    </div>
+    <div class="skill-group">
+      <h4>Tools & Workflow</h4>
+      <div class="pills"><span class="pill">Git</span><span class="pill">GitHub</span><span class="pill">VS Code</span><span class="pill">Linux</span><span class="pill">Postman</span><span class="pill">Canva</span></div>
+    </div>
+  </section>
 
-<br/>
+  <section id="projects">
+    <h2>💼 Featured Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>🩸 Life Flow</h3>
+        <div class="sub">Blood Bank Management System</div>
+        <div class="stack">HTML • Tailwind CSS • JavaScript • Node.js</div>
+        <ul>
+          <li>Responsive platform connecting blood donors with patients</li>
+          <li>Donor registration with OTP authentication and blood search</li>
+          <li>Urgent request handling and an admin dashboard</li>
+        </ul>
+      </article>
 
-## 🏆 Certifications & Achievements
+      <article class="card">
+        <h3>💪 Flourish-Fit</h3>
+        <div class="sub">Fitness & Wellness Platform</div>
+        <div class="stack">React • Node.js • Express • MongoDB</div>
+        <ul>
+          <li>MERN platform to track workouts and monitor progress</li>
+          <li>Supports users in working toward their health goals</li>
+          <li>Modern, responsive, user-friendly interface</li>
+        </ul>
+      </article>
 
-### Industry Certifications
-- **☁️ Oracle Certified Foundations Associate** — Oracle Cloud Infrastructure 2025 (September 2025 – September 2027)
-  - Demonstrates hands-on knowledge of Oracle Cloud services, infrastructure, and deployment practices
+      <article class="card">
+        <h3>📋 College Feedback System</h3>
+        <div class="sub">Student Feedback Platform</div>
+        <div class="stack">React • Node.js • Express • Supabase</div>
+        <ul>
+          <li>Collects student feedback</li>
+          <li>Generates structured PDF reports</li>
+          <li>Built to handle a large number of users</li>
+        </ul>
+      </article>
+    </div>
+    <p class="lead" style="margin-top: 22px; text-align: center;">
+      📌 More work on my <a href="https://github.com/Navaneeth3239?tab=repositories" target="_blank" rel="noopener" style="color: var(--accent);">GitHub repositories</a>
+    </p>
+  </section>
 
-### Hackathons & Competitions
-- **🥇 Rathinum Grand Fest (RGF) Hackathon** — First Prize Winner (March 2026)
-  - India's Mega Techno-Cultural Fest, Rathinum Group of Institutions, Coimbatore
-  - Competed against 100+ developers; recognized for exceptional talent, skills, and dedication
+  <section id="achievements">
+    <h2>🏆 Certifications & Achievements</h2>
 
-- **📡 POLY FIESTA State-Level Technical Symposium** — Participant (KS Rangsamy Institute of Technology)
-  - Showcased technical knowledge at state-level competition
-  - Score: 32 / 40
+    <div class="achv">
+      <div class="icon">☁️</div>
+      <div>
+        <h3>Oracle Certified Foundations Associate</h3>
+        <div class="meta">Oracle Cloud Infrastructure 2025 · Issued September 03, 2025 · Valid until September 03, 2027</div>
+      </div>
+    </div>
 
-### Additional Achievements
-- **🎖️ Certificate of Creativity** — NP Skills Foundation (June 2026)
-- **34 GitHub Contributions** (Feb 2026 – Present)
-- **3-day Current Streak** on GitHub (actively shipping code)
+    <div class="achv">
+      <div class="icon">🥉</div>
+      <div>
+        <h3>Third Place — Hackathon, Rathinam Grand Fest (RGF)</h3>
+        <div class="meta">Rathinam Group of Institutions, Coimbatore · March 2026</div>
+      </div>
+    </div>
 
-<br/>
+    <div class="achv">
+      <div class="icon">📡</div>
+      <div>
+        <h3>Paper Presentation — POLY FIESTA State-Level Technical Symposium</h3>
+        <div class="meta">K.S. Rangasamy Institute of Technology · December 2025</div>
+      </div>
+    </div>
 
-## 📊 GitHub Activity
+    <div class="achv">
+      <div class="icon">🎖️</div>
+      <div>
+        <h3>Certificate of Creativity</h3>
+        <div class="meta">NP Skills Foundation · June 2026</div>
+      </div>
+    </div>
+  </section>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Navaneeth3239&theme=tokyonight&hide_border=true" height="165"/>
-</p>
+  <section id="activity">
+    <h2>📊 GitHub Activity</h2>
+    <p class="lead">Live contribution stats from my GitHub profile.</p>
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Navaneeth3239&theme=tokyonight&hide_border=true"
+         alt="GitHub streak statistics" style="max-width: 100%; border-radius: 12px; margin-top: 10px;" />
+  </section>
 
-<br/>
+  <section id="growth">
+    <h2>🎯 Areas I'm Growing In</h2>
+    <ul class="list-check">
+      <li><strong>Cloud:</strong> Building on the Oracle Cloud foundations I've certified in</li>
+      <li><strong>AI:</strong> Python and practical AI application development</li>
+      <li><strong>Cybersecurity:</strong> Secure authentication and safe API design</li>
+      <li><strong>DevOps:</strong> Deployment and CI/CD basics</li>
+    </ul>
+  </section>
 
-## 📚 Learning & Growth
+  <section id="looking">
+    <h2>🎯 What I'm Looking For</h2>
+    <ul class="list-check">
+      <li>Full Stack Developer roles where I can own features end-to-end</li>
+      <li>Internships and entry-level positions where I can contribute and keep learning</li>
+      <li>Teams that value clean code and thoughtful design</li>
+    </ul>
+  </section>
 
-**Current Focus:**
-- **Cloud Infrastructure** — Oracle Certified; actively building scalable cloud applications
-- **AI/Machine Learning** — Python, model optimization, LLM integrations
-- **Cybersecurity** best practices — authentication, data protection, secure API design
-- **DevOps fundamentals** — container orchestration, CI/CD pipelines
+  <section id="contact" class="contact">
+    <h2 style="justify-content: center;">📫 Let's Connect</h2>
+    <p class="lead">I'm actively looking for full-time and internship opportunities as a Full Stack Developer.<br>If you're hiring or want to talk tech, I'd be glad to hear from you.</p>
+    <div class="buttons">
+      <a class="btn" href="mailto:navaneeth3239@gmail.com">📧 Email Me</a>
+      <a class="btn alt" href="https://linkedin.com/in/navaneeth-b-74a4143ab" target="_blank" rel="noopener">🔗 LinkedIn</a>
+    </div>
+  </section>
 
-**Competitive Edge:**
-- Won hackathon competition (March 2026) against 100+ developers
-- Industry-recognized cloud certification at early career stage
-- Proven ability to perform under pressure and deliver quality code quickly
+</main>
 
-Why This Matters: I don't just use frameworks — I understand the principles behind them. I've proven this in competitive settings. This helps me make better architectural decisions, debug faster, and contribute meaningfully from day one.
+<footer>
+  <p>© Navaneeth B · Let's build something great together</p>
+</footer>
 
-<br/>
-
-## 🎯 What I'm Looking For
-
-✅ **Full-stack roles** where I can own features end-to-end  
-✅ **Teams that value code quality** and thoughtful architecture  
-✅ **Mentorship opportunities** from senior developers  
-✅ **Real problems** that need solving, not placeholder projects  
-✅ **Internships & Entry-level opportunities** where I can contribute meaningfully and grow  
-
-<br/>
-
-## 📫 Let's Connect
-
-I'm actively looking for full-time and internship opportunities as a Full Stack Developer.  
-If you're hiring or just want to talk tech, I'd love to hear from you.
-
-<svg xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:auto" data-h="160" viewBox="0 0 1200 160" role="img" aria-label="Thanks for visiting">
-  <defs>
-    <linearGradient id="f-bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#5B2FD6"/>
-      <stop offset="1" stop-color="#0B1026"/>
-    </linearGradient>
-    <clipPath id="f-card"><rect width="1200" height="160" rx="20"/></clipPath>
-  </defs>
-  <g clip-path="url(#f-card)">
-    <rect width="1200" height="160" fill="url(#f-bg)"/>
-    <path d="M0 45C220 5 420 80 660 45S1020 15 1200 45V0H0Z" fill="#FFFFFF" fill-opacity="0.08"/>
-    <path d="M0 130C260 90 480 165 760 125S1060 115 1200 135V160H0Z" fill="#FFFFFF" fill-opacity="0.08"/>
-    <text x="600" y="94" text-anchor="middle" font-family="'Segoe UI',Poppins,Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#FFFFFF">Thanks for visiting. Let's build something real.</text>
-  </g>
-</svg>
+</body>
+</html>
